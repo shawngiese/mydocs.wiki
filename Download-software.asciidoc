@@ -102,3 +102,9 @@ Java can be downloaded from http://java.com/en/download/index.jsp. Go to the Jav
 	Java HotSpot(TM) 64-Bit Server VM (build 20.2-b06, mixed mode
 
 If you do not see a java version number check the Java help center for possible solutions.  The Java help center is available at http://java.com/en/download/help/index.xml.
+
+Other pages:
+
+* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
+* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
