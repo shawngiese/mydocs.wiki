@@ -52,3 +52,9 @@ Now, you should have a new PDF file in your DocBook directory called book.pdf. T
 Open the book.pdf in your Acrobat Reader and you should see all of your content. See if you can generate other types of documents from your book.fo file, for example rtf.  
 
 Congratulations, you now have a new DocBook toolchain. This is a good time to archive the DocBook folder that you are using.
+
+Other pages: 
+
+* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
+* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
