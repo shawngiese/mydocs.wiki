@@ -16,3 +16,9 @@ You can definitely create your own DocBook toolchain using open source software.
 In summary, you use the DocBook Stylesheets and an XSLT processor to convert your XML book into another text format, such as HTML.  If you want to convert your XML book into a non-text format, such as a PDF, you will first convert the book to a special format calleed formatting objects (FO).  Then you will use a formatting objects processor to make the transformation into a PDF file.
 
 These instructions will summarize the steps to create your own toolchain. 
+
+Other pages:
+
+* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
+* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
+* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
