@@ -12,3 +12,10 @@ Possible tools:
 * Render X's XEP - for additional PDF output options if needed such as creating sidebars from DocBook. (http://www.renderx.com/tools/xep.html)
 * Adobe Acrobat Professional - if any special PDF features were absolutely needed.
 * AntConc - for verifying writing guidelines and maintain common word usage. (http://www.antlab.sci.waseda.ac.jp/software.html)
+
+Other pages:
+
+* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
+* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
+* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
