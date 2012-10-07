@@ -13,3 +13,9 @@ Some references that I've found very useful are listed here:
 * DocBook 5: The Definitive Guide http://www.DocBook.org/tdg5/en/html/
 * DocBook XSL: The Complete Guide http://www.sagehill.net/DocBookxsl/
 * DocBook FAQ http://www.dpawson.co.uk/DocBook/
+
+Other pages:
+
+* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
+* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
