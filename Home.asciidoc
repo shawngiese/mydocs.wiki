@@ -2,8 +2,8 @@ Welcome to my docbook wiki!
 
 The following pages are available.
 
-* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
-* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
-* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
-* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
-* https://github.com/shawngiese/docbook/wiki/Additional-tools[Additional tools]
+* https://github.com/shawngiese/mydocs/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/mydocs/wiki/Download-software[Download software]
+* https://github.com/shawngiese/mydocs/wiki/Test-the-toolchain[Test the toolchain]
+* https://github.com/shawngiese/mydocs/wiki/Customize-output[Customize the output]
+* https://github.com/shawngiese/mydocs/wiki/Additional-tools[Additional tools]
