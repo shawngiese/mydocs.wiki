@@ -55,6 +55,6 @@ Congratulations, you now have a new DocBook toolchain. This is a good time to ar
 
 Other pages: 
 
-* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
-* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
-* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
+* https://github.com/shawngiese/mydocs/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/mydocs/wiki/Download-software[Download software]
+* https://github.com/shawngiese/mydocs/wiki/Customize-output[Customize the output]
