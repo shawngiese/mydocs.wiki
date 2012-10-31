@@ -19,6 +19,6 @@ These instructions will summarize the steps to create your own toolchain.
 
 Other pages:
 
-* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
-* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
-* https://github.com/shawngiese/docbook/wiki/Customize-output[Customize the output]
+* https://github.com/shawngiese/mydocs/wiki/Download-software[Download software]
+* https://github.com/shawngiese/mydocs/wiki/Test-the-toolchain[Test the toolchain]
+* https://github.com/shawngiese/mydocs/wiki/Customize-output[Customize the output]
