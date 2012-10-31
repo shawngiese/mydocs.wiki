@@ -16,6 +16,6 @@ Some references that I've found very useful are listed here:
 
 Other pages:
 
-* https://github.com/shawngiese/docbook/wiki/DocBook-toolchain[The DocBook toolchain]
-* https://github.com/shawngiese/docbook/wiki/Download-software[Download software]
-* https://github.com/shawngiese/docbook/wiki/Test-the-toolchain[Test the toolchain]
+* https://github.com/shawngiese/mydocs/wiki/DocBook-toolchain[The DocBook toolchain]
+* https://github.com/shawngiese/mydocs/wiki/Download-software[Download software]
+* https://github.com/shawngiese/mydocs/wiki/Test-the-toolchain[Test the toolchain]
