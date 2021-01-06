@@ -26,7 +26,8 @@ Xsltproc requires you to pick the operating system of your computer and then dow
 
 After opening the archives, copy the xsltproc.exe from the bin directory of the libxslt folder, to the c:\DocBook folder you created.  Copy the following files to the same c:\DocBook folder:
 
- * iconv.dll from the bin directory of the iconv folder.
+ * libiconv.dll from the bin directory of the iconv folder
+ * libwinpthread-1.dll, new recently. Not sure the best source but I got mine from https://github.com/CoppeliaRobotics/xsltproc-win
  * libxml2.dll from the bin directory of the libxml2 folder
  * libexslt.dll from the bin directory of the libxslt folder
  * libxslt.dll from the bin directory of the libxslt folder
@@ -36,8 +37,9 @@ You should now have a folder with the following files in it.
 
 	c:\DocBook
 		DocBook-xsl-1.79.1
-		iconv.dll     
-		libexslt.dll   
+		libexslt.dll     
+		libiconv.dll
+		libwinpthread-1.dll   
 		libxml2.dll   
 		libxslt.dll     
 		xsltproc.exe   
