@@ -1,10 +1,10 @@
 The tools I use:
 
-* Text editor - any will do but Sublime Text 2 is my preferred editor. (http://www.sublimetext.com)
-* AsciiDoc - downloadable files for direct file conversion to PDF, HTML and XML DocBook. I use MacPorts to install this on Mac OS X. (http://www.methods.co.nz/asciidoc/)
+* Text editor - any will do but Sublime Text 3 is my preferred editor. (http://www.sublimetext.com)
+* AsciiDoc - downloadable files for direct file conversion to PDF, HTML and XML DocBook. I use MacPorts to install this on Mac OS X. Be sure to grab version 9+ for Python 3 support (https://asciidoc.org/)
 * DocBook toolchain - Apache FOP, DocBook stylesheets, xsltproc (there is a toolchain packaged with the AsciiDoc installation). 
 * Custom stylesheet - for DocBook output.
-* TechSmith's SnagiIt - for screen captures. (http://www.techsmith.com)
+* TechSmith's SnagiIt - for optional screen captures. (http://www.techsmith.com)
 
 Possible tools:
 
