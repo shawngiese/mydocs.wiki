@@ -1,6 +1,6 @@
 == Download software:
 
-You will need the following software:
+You will need the following software to run on Windows 10 with Python 3.8:
 
 * The latest DocBook XSL stylesheets at http://docbook.sourceforge.net/release/xsl/current/.
 * An XSLT processor such as xsltproc. Xsltproc is available for Windows in the libxslt-1.1.28-win32-x86_64.7z download from http://www.xmlsoft.org/downloads.html. 
