@@ -1,12 +1,14 @@
 == Download software:
 
-You will need the following software to run on Windows 10 with Python 3.8:
+You will need the following software to run a DocBook toolchain on Windows 10 with Python 3.8:
 
 * The latest DocBook XSL stylesheets at http://docbook.sourceforge.net/release/xsl/current/.
 * An XSLT processor such as xsltproc. Xsltproc is available for Windows in the libxslt-1.1.28-win32-x86_64.7z download from http://www.xmlsoft.org/downloads.html. 
 	. Alternatively, you can use Saxon http://saxon.sourceforge.net/ or Xalan http://xml.apache.org/xalan-j/.  These two alternatives require a Java Runtime to use.
-* A Formatting Objects processor such as FOP from http://xmlgraphics.apache.org/fop/download.html. This requires a Java Runtime to use. 
-	. There are commercial alternatives to this such as the XMLmind XSL-FO Convertor http://www.xmlmind.com/foconverter/, RederX XEP http://www.renderx.com/tools/xep.html, Antenna House http://www.antennahouse.com/product.htm.
+* A Formatting Objects processor such as FOP from http://xmlgraphics.apache.org/fop/download.html. This requires a Java Runtime to use. There are commercial alternatives to this such as:
+  ** XMLmind XSL-FO Convertor http://www.xmlmind.com/foconverter/
+  ** RederX XEP http://www.renderx.com/tools/xep.html
+  ** Antenna House http://www.antennahouse.com/product.htm
 
 .Supporting software
 If any of the software you are using in your toolchain require Java, be sure to have a Java Runtime installed on your computer.  Java can be downloaded from http://java.com/en/download/index.jsp.
@@ -14,12 +16,12 @@ If any of the software you are using in your toolchain require Java, be sure to 
 The toolchain software that you are downloading is probably compressed archives like zip. After downloading the software in the toolchain, you need a software such as 7-zip http://www.7-zip.org/ to open these archives.
 
 === Downloading the DocBook XSL Stylesheets
-This is the easiest part of the toolchain to download.  All of the stylesheet files that you need are in a single file to download.  At the time of this writing, that file was DocBook-xsl-1.77.1.zip (6.1 MB).
+This is the easiest part of the toolchain to download.  All of the stylesheet files that you need are in a single file to download.  At the time of this writing, that file was DocBook-xsl-1.79.1.zip.
 
-After opening the archive, copy all of the files to a new folder such as c:\DocBook. You should now have a folder with the following files in it.
+After opening the archive, copy all of the files to a new folder such as c:\asciidoc. You should now have a folder with the following files in it.
 
-	c:\DocBook
-		DocBook-xsl-1.79.1    
+	c:\asciidoc
+		docbook-xsl-1.79.1    
 
 === Downloading xsltproc (an XSLT processor)
 Xsltproc requires you to pick the operating system of your computer and then download a few files.  For Windows binaries (binaries are ready to run software, source is software that needs a software programmer to run), download the iconv, libxml2, libxslt, mingwrt, and zlib files.  These files will have names like iconv-1.14-win32-x86_64.7z to show which version they are.  
@@ -35,23 +37,24 @@ After opening the archives, copy the xsltproc.exe from the bin directory of the 
 
 You should now have a folder with the following files in it.
 
-	c:\DocBook
-		DocBook-xsl-1.79.1
-		libexslt.dll     
-		libiconv.dll
-		libwinpthread-1.dll   
-		libxml2.dll   
-		libxslt.dll     
-		xsltproc.exe   
-		zlib1.dll     
+	c:\asciidoc
+		docbook-xsl-1.79.1
+		xslttools64
+			libexslt-0.dll    
+			libiconv-2.dll
+			libwinpthread-1.dll   
+			libxml2-2.dll 
+			libxslt-1.dll    
+			xsltproc.exe   
+			zlib1.dll    
 
 If you use your command prompt from this directory you can already test if the xsltproc software can run.
 
-	C:\DocBook>xsltproc.exe
-	Usage: xsltproc.exe [options] stylesheet file [file ...]
-	   Options:
-	        --version or -V: show the version of libxml and libxslt used
-	        --verbose or -v: show logs of what's happening
+	C:\asciidoc>xslttools64>xsltproc.exe
+	Usage: xsltproc [options] stylesheet file [file ...]
+	Options:
+		--version or -V: show the version of libxml and libxslt used
+		--verbose or -v: show logs of what's happening
 	        ...
  
 There are other processors such as Saxon, MSXML from Microsoft, and more that you can find with a Google search. The xsltproc software does not require Java and can be be downloaded for free.  
@@ -59,18 +62,13 @@ There are other processors such as Saxon, MSXML from Microsoft, and more that yo
 === Downloading Apache FOP
 The Apache FOP  requires you to pick the operating system of your computer and then download a single file.  For Windows binaries (binaries are ready to run software, source is software that needs a software programmer to run), download the fop-2.5-bin.zip file.  This is the current version at the time of this writing.
 
-After opening the archive, copy the fop-2.5 directory, to the c:\DocBook folder you created. Your DocBook folder should contain the following files and folders.
+After opening the archive, copy the fop-2.5 directory, to the c:\asciidoc folder you created. Your folder should contain the following files and folders.
 
-	c:\DocBook
+	c:\asciidoc
+		asciidoc-9.0.4
+		docbook-xsl-1.79.1
 		fop-2.5
-		DocBook-xsl-1.79.1
-		iconv.dll     
-		libexslt.dll 
-		libwinpthread-1.dll 
-		libxml2.dll   
-		libxslt.dll     
-		xsltproc.exe   
-		zlib1.dll    
+		xslttools64  
 
 Apache FOP requires a Java Runtime to be installed on your computer.  You can check if you have this installed by running "java -version" from your command prompt.  If you see something similar to the following output, your Java Runtime should be installed.
 
@@ -86,7 +84,7 @@ If you do not see a java version number or see something similar to the followin
 
 If Java is installed, you use your command prompt from the fop-2.5 directory to test if the fop software can run.
 	
-	C:\DocBook\fop-2.5>fop.bat
+	C:\asciidoc\fop-2.5>fop.bat
 	FOP Version 2.5
 
 	USAGE
